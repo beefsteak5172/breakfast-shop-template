@@ -1,0 +1,363 @@
+{
+  "version": "breakfast-template-1",
+  "status": "暫定範本、待定版",
+  "shop": {
+    "name": "早餐店（暫定範本）",
+    "slogan": "現做早餐（暫定標語）",
+    "address": "待提供",
+    "phone": "待提供",
+    "taxId": "待提供",
+    "businessHours": "待提供",
+    "closedDays": "待提供"
+  },
+  "priceNote": "全部為暫定範本價、含稅，不另加稅",
+  "currency": "TWD",
+  "taxIncluded": true,
+  "localPort": 8871,
+  "browserDbName": "breakfast_shop_db_v1",
+  "tables": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6"
+  ],
+  "dineInEnabled": true,
+  "takeoutEnabled": true,
+  "guestOrderEnabled": true,
+  "payment": {
+    "onsite": true,
+    "bankTransferReport": true,
+    "bankAccount": "待提供"
+  },
+  "invoice": {
+    "enabled": false,
+    "note": "未啟用／未測試，統編待提供"
+  },
+  "options": [
+    {
+      "id": "addEgg",
+      "name": "加蛋",
+      "required": false,
+      "choices": [
+        {
+          "id": "no",
+          "name": "不加蛋",
+          "price": 0
+        },
+        {
+          "id": "yes",
+          "name": "加蛋",
+          "price": 15
+        }
+      ]
+    },
+    {
+      "id": "scallion",
+      "name": "蔥花",
+      "required": false,
+      "choices": [
+        {
+          "id": "yes",
+          "name": "加蔥",
+          "price": 0
+        },
+        {
+          "id": "no",
+          "name": "不加蔥",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "id": "spicy",
+      "name": "辣度",
+      "required": false,
+      "choices": [
+        {
+          "id": "none",
+          "name": "不辣",
+          "price": 0
+        },
+        {
+          "id": "mild",
+          "name": "小辣",
+          "price": 0
+        },
+        {
+          "id": "hot",
+          "name": "大辣",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "id": "sweetness",
+      "name": "飲料甜度",
+      "required": false,
+      "choices": [
+        {
+          "id": "normal",
+          "name": "正常甜",
+          "price": 0
+        },
+        {
+          "id": "half",
+          "name": "半糖",
+          "price": 0
+        },
+        {
+          "id": "none",
+          "name": "無糖",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "id": "ice",
+      "name": "飲料冰量",
+      "required": false,
+      "choices": [
+        {
+          "id": "normal",
+          "name": "正常冰",
+          "price": 0
+        },
+        {
+          "id": "less",
+          "name": "少冰",
+          "price": 0
+        },
+        {
+          "id": "none",
+          "name": "去冰",
+          "price": 0
+        },
+        {
+          "id": "hot",
+          "name": "熱",
+          "price": 0
+        }
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": "danbing",
+      "name": "蛋餅類",
+      "items": [
+        {
+          "id": "egg-plain",
+          "name": "原味蛋餅",
+          "price": 35,
+          "category": "danbing",
+          "image": "images/egg-plain.svg",
+          "imageStatus": "暫定範本圖（本機SVG，正式營業前換店家實拍）",
+          "taxIncluded": true
+        },
+        {
+          "id": "egg-cheese",
+          "name": "起司蛋餅",
+          "price": 45,
+          "category": "danbing",
+          "image": "images/egg-cheese.svg",
+          "imageStatus": "暫定範本圖（本機SVG，正式營業前換店家實拍）",
+          "taxIncluded": true
+        },
+        {
+          "id": "egg-bacon",
+          "name": "培根蛋餅",
+          "price": 50,
+          "category": "danbing",
+          "image": "images/egg-bacon.svg",
+          "imageStatus": "暫定範本圖（本機SVG，正式營業前換店家實拍）",
+          "taxIncluded": true
+        },
+        {
+          "id": "egg-corn",
+          "name": "玉米蛋餅",
+          "price": 45,
+          "category": "danbing",
+          "image": "images/egg-corn.svg",
+          "imageStatus": "暫定範本圖（本機SVG，正式營業前換店家實拍）",
+          "taxIncluded": true
+        }
+      ]
+    },
+    {
+      "id": "toast",
+      "name": "吐司類",
+      "items": [
+        {
+          "id": "toast-egg",
+          "name": "火腿蛋吐司",
+          "price": 45,
+          "category": "toast",
+          "image": "images/toast-egg.svg",
+          "imageStatus": "暫定範本圖（本機SVG，正式營業前換店家實拍）",
+          "taxIncluded": true
+        },
+        {
+          "id": "toast-pork",
+          "name": "豬排蛋吐司",
+          "price": 60,
+          "category": "toast",
+          "image": "images/toast-pork.svg",
+          "imageStatus": "暫定範本圖（本機SVG，正式營業前換店家實拍）",
+          "taxIncluded": true
+        },
+        {
+          "id": "toast-tuna",
+          "name": "鮪魚蛋吐司",
+          "price": 55,
+          "category": "toast",
+          "image": "images/toast-tuna.svg",
+          "imageStatus": "暫定範本圖（本機SVG，正式營業前換店家實拍）",
+          "taxIncluded": true
+        }
+      ]
+    },
+    {
+      "id": "burger",
+      "name": "漢堡類",
+      "items": [
+        {
+          "id": "burger-pork",
+          "name": "豬排漢堡",
+          "price": 65,
+          "category": "burger",
+          "image": "images/burger-pork.svg",
+          "imageStatus": "暫定範本圖（本機SVG，正式營業前換店家實拍）",
+          "taxIncluded": true
+        },
+        {
+          "id": "burger-chicken",
+          "name": "卡拉雞腿堡",
+          "price": 75,
+          "category": "burger",
+          "image": "images/burger-chicken.svg",
+          "imageStatus": "暫定範本圖（本機SVG，正式營業前換店家實拍）",
+          "taxIncluded": true
+        },
+        {
+          "id": "burger-egg",
+          "name": "培根蛋漢堡",
+          "price": 60,
+          "category": "burger",
+          "image": "images/burger-egg.svg",
+          "imageStatus": "暫定範本圖（本機SVG，正式營業前換店家實拍）",
+          "taxIncluded": true
+        }
+      ]
+    },
+    {
+      "id": "rice",
+      "name": "飯糰與主食",
+      "items": [
+        {
+          "id": "riceball",
+          "name": "招牌飯糰",
+          "price": 50,
+          "category": "rice",
+          "image": "images/riceball.svg",
+          "imageStatus": "暫定範本圖（本機SVG，正式營業前換店家實拍）",
+          "taxIncluded": true
+        },
+        {
+          "id": "radish-cake",
+          "name": "蘿蔔糕",
+          "price": 40,
+          "category": "rice",
+          "image": "images/radish-cake.svg",
+          "imageStatus": "暫定範本圖（本機SVG，正式營業前換店家實拍）",
+          "taxIncluded": true
+        },
+        {
+          "id": "fried-noodle",
+          "name": "鐵板麵",
+          "price": 70,
+          "category": "rice",
+          "image": "images/fried-noodle.svg",
+          "imageStatus": "暫定範本圖（本機SVG，正式營業前換店家實拍）",
+          "taxIncluded": true
+        }
+      ]
+    },
+    {
+      "id": "snack",
+      "name": "點心類",
+      "items": [
+        {
+          "id": "hash-brown",
+          "name": "薯餅",
+          "price": 30,
+          "category": "snack",
+          "image": "images/hash-brown.svg",
+          "imageStatus": "暫定範本圖（本機SVG，正式營業前換店家實拍）",
+          "taxIncluded": true
+        },
+        {
+          "id": "nuggets",
+          "name": "雞塊（暫定份量）",
+          "price": 45,
+          "category": "snack",
+          "image": "images/nuggets.svg",
+          "imageStatus": "暫定範本圖（本機SVG，正式營業前換店家實拍）",
+          "taxIncluded": true
+        },
+        {
+          "id": "hotdog",
+          "name": "小熱狗（暫定份量）",
+          "price": 35,
+          "category": "snack",
+          "image": "images/hotdog.svg",
+          "imageStatus": "暫定範本圖（本機SVG，正式營業前換店家實拍）",
+          "taxIncluded": true
+        }
+      ]
+    },
+    {
+      "id": "drink",
+      "name": "飲料類",
+      "items": [
+        {
+          "id": "soy-milk",
+          "name": "豆漿",
+          "price": 25,
+          "category": "drink",
+          "image": "images/soy-milk.svg",
+          "imageStatus": "暫定範本圖（本機SVG，正式營業前換店家實拍）",
+          "taxIncluded": true
+        },
+        {
+          "id": "milk-tea",
+          "name": "奶茶",
+          "price": 30,
+          "category": "drink",
+          "image": "images/milk-tea.svg",
+          "imageStatus": "暫定範本圖（本機SVG，正式營業前換店家實拍）",
+          "taxIncluded": true
+        },
+        {
+          "id": "black-tea",
+          "name": "紅茶",
+          "price": 20,
+          "category": "drink",
+          "image": "images/black-tea.svg",
+          "imageStatus": "暫定範本圖（本機SVG，正式營業前換店家實拍）",
+          "taxIncluded": true
+        },
+        {
+          "id": "coffee",
+          "name": "咖啡",
+          "price": 45,
+          "category": "drink",
+          "image": "images/coffee.svg",
+          "imageStatus": "暫定範本圖（本機SVG，正式營業前換店家實拍）",
+          "taxIncluded": true
+        }
+      ]
+    }
+  ]
+}

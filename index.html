@@ -1,0 +1,10 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>早餐店（暫定範本）</title><style>body{font-family:system-ui,'Microsoft JhengHei',sans-serif;margin:0;background:#fff7ed;color:#431407}header{background:#ea580c;color:#fff;padding:20px}main{max-width:1000px;margin:auto;padding:16px}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px}.card{background:#fff;border-radius:14px;padding:12px;box-shadow:0 2px 8px #0002}.card img{width:100%;border-radius:10px}button{background:#ea580c;color:#fff;border:0;border-radius:10px;padding:10px 16px;cursor:pointer}input,select,textarea{padding:9px;border:1px solid #ccc;border-radius:8px}.note{background:#ffedd5;padding:10px;border-radius:10px}</style></head><body>
+<header><h1 id="shopName">早餐店（暫定範本）</h1><p>現做早餐・內用／外帶</p></header><main>
+<p class="note">暫定範本：店名、菜單、價格待定版；地址、電話、營業時間待提供。價格含稅，不另加稅。</p>
+<p><a href="order.html"><button>線上點餐</button></a></p><div id="menu"></div></main>
+<script>
+fetch('menu_config.json').then(r=>r.json()).then(m=>{
+ document.getElementById('shopName').textContent=m.shop.name;
+ document.getElementById('menu').innerHTML=m.categories.map(c=>'<h2>'+c.name+'</h2><div class="grid">'+c.items.map(i=>'<div class="card"><img src="'+i.image+'" alt="'+i.name+'"><h3>'+i.name+'</h3><p>$'+i.price+'（暫定含稅）</p></div>').join('')+'</div>').join('');
+});
+</script></body></html>
