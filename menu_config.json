@@ -1,363 +1,929 @@
 {
-  "version": "breakfast-template-1",
-  "status": "暫定範本、待定版",
-  "shop": {
-    "name": "早餐店（暫定範本）",
-    "slogan": "現做早餐（暫定標語）",
-    "address": "待提供",
-    "phone": "待提供",
-    "taxId": "待提供",
-    "businessHours": "待提供",
-    "closedDays": "待提供"
-  },
-  "priceNote": "全部為暫定範本價、含稅，不另加稅",
-  "currency": "TWD",
-  "taxIncluded": true,
-  "localPort": 8871,
-  "browserDbName": "breakfast_shop_db_v1",
-  "tables": [
-    "A1",
-    "A2",
-    "A3",
-    "A4",
-    "A5",
-    "A6"
-  ],
-  "dineInEnabled": true,
-  "takeoutEnabled": true,
-  "guestOrderEnabled": true,
-  "payment": {
-    "onsite": true,
-    "bankTransferReport": true,
-    "bankAccount": "待提供"
-  },
-  "invoice": {
-    "enabled": false,
-    "note": "未啟用／未測試，統編待提供"
-  },
-  "options": [
+ "menu": [
+  {
+   "title": "蛋餅類",
+   "description": "",
+   "items": [
     {
-      "id": "addEgg",
-      "name": "加蛋",
-      "required": false,
-      "choices": [
-        {
-          "id": "no",
-          "name": "不加蛋",
-          "price": 0
-        },
-        {
-          "id": "yes",
-          "name": "加蛋",
-          "price": 15
-        }
-      ]
+     "id": "m001",
+     "name": "原味蛋餅",
+     "itemShortName": "原味蛋餅",
+     "printShortName": "原味蛋餅",
+     "price": 35,
+     "description": "原味蛋餅，現做早餐（暫定範本價、含稅）；加蛋、口味、飲料甜度冰量自己選。",
+     "hoverDescription": "",
+     "image": "images/m001.jpg",
+     "gallery": [],
+     "ingredients": [],
+     "nutrition": {
+      "protein": 0,
+      "calories": 0,
+      "carbs": 0,
+      "fat": 0
+     },
+     "isAvailable": true,
+     "isHidden": false,
+     "isHoverInfoEnabled": false,
+     "customizations": {
+      "sizeChoice": {
+       "choices": 1
+      },
+      "sweetChoice": {
+       "choices": 1
+      },
+      "iceChoice": {
+       "choices": 1
+      }
+     },
+     "customizationOrder": [
+      "sizeChoice",
+      "sweetChoice",
+      "iceChoice"
+     ]
     },
     {
-      "id": "scallion",
-      "name": "蔥花",
-      "required": false,
-      "choices": [
-        {
-          "id": "yes",
-          "name": "加蔥",
-          "price": 0
-        },
-        {
-          "id": "no",
-          "name": "不加蔥",
-          "price": 0
-        }
-      ]
+     "id": "m002",
+     "name": "起司蛋餅",
+     "itemShortName": "起司蛋餅",
+     "printShortName": "起司蛋餅",
+     "price": 45,
+     "description": "起司蛋餅，現做早餐（暫定範本價、含稅）；加蛋、口味、飲料甜度冰量自己選。",
+     "hoverDescription": "",
+     "image": "images/m002.jpg",
+     "gallery": [],
+     "ingredients": [],
+     "nutrition": {
+      "protein": 0,
+      "calories": 0,
+      "carbs": 0,
+      "fat": 0
+     },
+     "isAvailable": true,
+     "isHidden": false,
+     "isHoverInfoEnabled": false,
+     "customizations": {
+      "sizeChoice": {
+       "choices": 1
+      },
+      "sweetChoice": {
+       "choices": 1
+      },
+      "iceChoice": {
+       "choices": 1
+      }
+     },
+     "customizationOrder": [
+      "sizeChoice",
+      "sweetChoice",
+      "iceChoice"
+     ]
     },
     {
-      "id": "spicy",
-      "name": "辣度",
-      "required": false,
-      "choices": [
-        {
-          "id": "none",
-          "name": "不辣",
-          "price": 0
-        },
-        {
-          "id": "mild",
-          "name": "小辣",
-          "price": 0
-        },
-        {
-          "id": "hot",
-          "name": "大辣",
-          "price": 0
-        }
-      ]
+     "id": "m003",
+     "name": "培根蛋餅",
+     "itemShortName": "培根蛋餅",
+     "printShortName": "培根蛋餅",
+     "price": 50,
+     "description": "培根蛋餅，現做早餐（暫定範本價、含稅）；加蛋、口味、飲料甜度冰量自己選。",
+     "hoverDescription": "",
+     "image": "images/m003.jpg",
+     "gallery": [],
+     "ingredients": [],
+     "nutrition": {
+      "protein": 0,
+      "calories": 0,
+      "carbs": 0,
+      "fat": 0
+     },
+     "isAvailable": true,
+     "isHidden": false,
+     "isHoverInfoEnabled": false,
+     "customizations": {
+      "sizeChoice": {
+       "choices": 1
+      },
+      "sweetChoice": {
+       "choices": 1
+      },
+      "iceChoice": {
+       "choices": 1
+      }
+     },
+     "customizationOrder": [
+      "sizeChoice",
+      "sweetChoice",
+      "iceChoice"
+     ]
     },
     {
-      "id": "sweetness",
-      "name": "飲料甜度",
-      "required": false,
-      "choices": [
-        {
-          "id": "normal",
-          "name": "正常甜",
-          "price": 0
-        },
-        {
-          "id": "half",
-          "name": "半糖",
-          "price": 0
-        },
-        {
-          "id": "none",
-          "name": "無糖",
-          "price": 0
-        }
-      ]
-    },
-    {
-      "id": "ice",
-      "name": "飲料冰量",
-      "required": false,
-      "choices": [
-        {
-          "id": "normal",
-          "name": "正常冰",
-          "price": 0
-        },
-        {
-          "id": "less",
-          "name": "少冰",
-          "price": 0
-        },
-        {
-          "id": "none",
-          "name": "去冰",
-          "price": 0
-        },
-        {
-          "id": "hot",
-          "name": "熱",
-          "price": 0
-        }
-      ]
+     "id": "m004",
+     "name": "玉米蛋餅",
+     "itemShortName": "玉米蛋餅",
+     "printShortName": "玉米蛋餅",
+     "price": 45,
+     "description": "玉米蛋餅，現做早餐（暫定範本價、含稅）；加蛋、口味、飲料甜度冰量自己選。",
+     "hoverDescription": "",
+     "image": "images/m004.jpg",
+     "gallery": [],
+     "ingredients": [],
+     "nutrition": {
+      "protein": 0,
+      "calories": 0,
+      "carbs": 0,
+      "fat": 0
+     },
+     "isAvailable": true,
+     "isHidden": false,
+     "isHoverInfoEnabled": false,
+     "customizations": {
+      "sizeChoice": {
+       "choices": 1
+      },
+      "sweetChoice": {
+       "choices": 1
+      },
+      "iceChoice": {
+       "choices": 1
+      }
+     },
+     "customizationOrder": [
+      "sizeChoice",
+      "sweetChoice",
+      "iceChoice"
+     ]
     }
-  ],
-  "categories": [
+   ]
+  },
+  {
+   "title": "吐司類",
+   "description": "",
+   "items": [
     {
-      "id": "danbing",
-      "name": "蛋餅類",
-      "items": [
-        {
-          "id": "egg-plain",
-          "name": "原味蛋餅",
-          "price": 35,
-          "category": "danbing",
-          "image": "images/egg-plain.svg",
-          "imageStatus": "暫定範本圖（本機SVG，正式營業前換店家實拍）",
-          "taxIncluded": true
-        },
-        {
-          "id": "egg-cheese",
-          "name": "起司蛋餅",
-          "price": 45,
-          "category": "danbing",
-          "image": "images/egg-cheese.svg",
-          "imageStatus": "暫定範本圖（本機SVG，正式營業前換店家實拍）",
-          "taxIncluded": true
-        },
-        {
-          "id": "egg-bacon",
-          "name": "培根蛋餅",
-          "price": 50,
-          "category": "danbing",
-          "image": "images/egg-bacon.svg",
-          "imageStatus": "暫定範本圖（本機SVG，正式營業前換店家實拍）",
-          "taxIncluded": true
-        },
-        {
-          "id": "egg-corn",
-          "name": "玉米蛋餅",
-          "price": 45,
-          "category": "danbing",
-          "image": "images/egg-corn.svg",
-          "imageStatus": "暫定範本圖（本機SVG，正式營業前換店家實拍）",
-          "taxIncluded": true
-        }
-      ]
+     "id": "m005",
+     "name": "火腿蛋吐司",
+     "itemShortName": "火腿蛋吐司",
+     "printShortName": "火腿蛋吐司",
+     "price": 45,
+     "description": "火腿蛋吐司，現做早餐（暫定範本價、含稅）；加蛋、口味、飲料甜度冰量自己選。",
+     "hoverDescription": "",
+     "image": "images/m005.jpg",
+     "gallery": [],
+     "ingredients": [],
+     "nutrition": {
+      "protein": 0,
+      "calories": 0,
+      "carbs": 0,
+      "fat": 0
+     },
+     "isAvailable": true,
+     "isHidden": false,
+     "isHoverInfoEnabled": false,
+     "customizations": {
+      "sizeChoice": {
+       "choices": 1
+      },
+      "sweetChoice": {
+       "choices": 1
+      },
+      "iceChoice": {
+       "choices": 1
+      }
+     },
+     "customizationOrder": [
+      "sizeChoice",
+      "sweetChoice",
+      "iceChoice"
+     ]
     },
     {
-      "id": "toast",
-      "name": "吐司類",
-      "items": [
-        {
-          "id": "toast-egg",
-          "name": "火腿蛋吐司",
-          "price": 45,
-          "category": "toast",
-          "image": "images/toast-egg.svg",
-          "imageStatus": "暫定範本圖（本機SVG，正式營業前換店家實拍）",
-          "taxIncluded": true
-        },
-        {
-          "id": "toast-pork",
-          "name": "豬排蛋吐司",
-          "price": 60,
-          "category": "toast",
-          "image": "images/toast-pork.svg",
-          "imageStatus": "暫定範本圖（本機SVG，正式營業前換店家實拍）",
-          "taxIncluded": true
-        },
-        {
-          "id": "toast-tuna",
-          "name": "鮪魚蛋吐司",
-          "price": 55,
-          "category": "toast",
-          "image": "images/toast-tuna.svg",
-          "imageStatus": "暫定範本圖（本機SVG，正式營業前換店家實拍）",
-          "taxIncluded": true
-        }
-      ]
+     "id": "m006",
+     "name": "豬排蛋吐司",
+     "itemShortName": "豬排蛋吐司",
+     "printShortName": "豬排蛋吐司",
+     "price": 60,
+     "description": "豬排蛋吐司，現做早餐（暫定範本價、含稅）；加蛋、口味、飲料甜度冰量自己選。",
+     "hoverDescription": "",
+     "image": "images/m006.jpg",
+     "gallery": [],
+     "ingredients": [],
+     "nutrition": {
+      "protein": 0,
+      "calories": 0,
+      "carbs": 0,
+      "fat": 0
+     },
+     "isAvailable": true,
+     "isHidden": false,
+     "isHoverInfoEnabled": false,
+     "customizations": {
+      "sizeChoice": {
+       "choices": 1
+      },
+      "sweetChoice": {
+       "choices": 1
+      },
+      "iceChoice": {
+       "choices": 1
+      }
+     },
+     "customizationOrder": [
+      "sizeChoice",
+      "sweetChoice",
+      "iceChoice"
+     ]
     },
     {
-      "id": "burger",
-      "name": "漢堡類",
-      "items": [
-        {
-          "id": "burger-pork",
-          "name": "豬排漢堡",
-          "price": 65,
-          "category": "burger",
-          "image": "images/burger-pork.svg",
-          "imageStatus": "暫定範本圖（本機SVG，正式營業前換店家實拍）",
-          "taxIncluded": true
-        },
-        {
-          "id": "burger-chicken",
-          "name": "卡拉雞腿堡",
-          "price": 75,
-          "category": "burger",
-          "image": "images/burger-chicken.svg",
-          "imageStatus": "暫定範本圖（本機SVG，正式營業前換店家實拍）",
-          "taxIncluded": true
-        },
-        {
-          "id": "burger-egg",
-          "name": "培根蛋漢堡",
-          "price": 60,
-          "category": "burger",
-          "image": "images/burger-egg.svg",
-          "imageStatus": "暫定範本圖（本機SVG，正式營業前換店家實拍）",
-          "taxIncluded": true
-        }
-      ]
-    },
-    {
-      "id": "rice",
-      "name": "飯糰與主食",
-      "items": [
-        {
-          "id": "riceball",
-          "name": "招牌飯糰",
-          "price": 50,
-          "category": "rice",
-          "image": "images/riceball.svg",
-          "imageStatus": "暫定範本圖（本機SVG，正式營業前換店家實拍）",
-          "taxIncluded": true
-        },
-        {
-          "id": "radish-cake",
-          "name": "蘿蔔糕",
-          "price": 40,
-          "category": "rice",
-          "image": "images/radish-cake.svg",
-          "imageStatus": "暫定範本圖（本機SVG，正式營業前換店家實拍）",
-          "taxIncluded": true
-        },
-        {
-          "id": "fried-noodle",
-          "name": "鐵板麵",
-          "price": 70,
-          "category": "rice",
-          "image": "images/fried-noodle.svg",
-          "imageStatus": "暫定範本圖（本機SVG，正式營業前換店家實拍）",
-          "taxIncluded": true
-        }
-      ]
-    },
-    {
-      "id": "snack",
-      "name": "點心類",
-      "items": [
-        {
-          "id": "hash-brown",
-          "name": "薯餅",
-          "price": 30,
-          "category": "snack",
-          "image": "images/hash-brown.svg",
-          "imageStatus": "暫定範本圖（本機SVG，正式營業前換店家實拍）",
-          "taxIncluded": true
-        },
-        {
-          "id": "nuggets",
-          "name": "雞塊（暫定份量）",
-          "price": 45,
-          "category": "snack",
-          "image": "images/nuggets.svg",
-          "imageStatus": "暫定範本圖（本機SVG，正式營業前換店家實拍）",
-          "taxIncluded": true
-        },
-        {
-          "id": "hotdog",
-          "name": "小熱狗（暫定份量）",
-          "price": 35,
-          "category": "snack",
-          "image": "images/hotdog.svg",
-          "imageStatus": "暫定範本圖（本機SVG，正式營業前換店家實拍）",
-          "taxIncluded": true
-        }
-      ]
-    },
-    {
-      "id": "drink",
-      "name": "飲料類",
-      "items": [
-        {
-          "id": "soy-milk",
-          "name": "豆漿",
-          "price": 25,
-          "category": "drink",
-          "image": "images/soy-milk.svg",
-          "imageStatus": "暫定範本圖（本機SVG，正式營業前換店家實拍）",
-          "taxIncluded": true
-        },
-        {
-          "id": "milk-tea",
-          "name": "奶茶",
-          "price": 30,
-          "category": "drink",
-          "image": "images/milk-tea.svg",
-          "imageStatus": "暫定範本圖（本機SVG，正式營業前換店家實拍）",
-          "taxIncluded": true
-        },
-        {
-          "id": "black-tea",
-          "name": "紅茶",
-          "price": 20,
-          "category": "drink",
-          "image": "images/black-tea.svg",
-          "imageStatus": "暫定範本圖（本機SVG，正式營業前換店家實拍）",
-          "taxIncluded": true
-        },
-        {
-          "id": "coffee",
-          "name": "咖啡",
-          "price": 45,
-          "category": "drink",
-          "image": "images/coffee.svg",
-          "imageStatus": "暫定範本圖（本機SVG，正式營業前換店家實拍）",
-          "taxIncluded": true
-        }
-      ]
+     "id": "m007",
+     "name": "鮪魚蛋吐司",
+     "itemShortName": "鮪魚蛋吐司",
+     "printShortName": "鮪魚蛋吐司",
+     "price": 55,
+     "description": "鮪魚蛋吐司，現做早餐（暫定範本價、含稅）；加蛋、口味、飲料甜度冰量自己選。",
+     "hoverDescription": "",
+     "image": "images/m007.jpg",
+     "gallery": [],
+     "ingredients": [],
+     "nutrition": {
+      "protein": 0,
+      "calories": 0,
+      "carbs": 0,
+      "fat": 0
+     },
+     "isAvailable": true,
+     "isHidden": false,
+     "isHoverInfoEnabled": false,
+     "customizations": {
+      "sizeChoice": {
+       "choices": 1
+      },
+      "sweetChoice": {
+       "choices": 1
+      },
+      "iceChoice": {
+       "choices": 1
+      }
+     },
+     "customizationOrder": [
+      "sizeChoice",
+      "sweetChoice",
+      "iceChoice"
+     ]
     }
+   ]
+  },
+  {
+   "title": "漢堡類",
+   "description": "",
+   "items": [
+    {
+     "id": "m008",
+     "name": "豬排漢堡",
+     "itemShortName": "豬排漢堡",
+     "printShortName": "豬排漢堡",
+     "price": 65,
+     "description": "豬排漢堡，現做早餐（暫定範本價、含稅）；加蛋、口味、飲料甜度冰量自己選。",
+     "hoverDescription": "",
+     "image": "images/m008.jpg",
+     "gallery": [],
+     "ingredients": [],
+     "nutrition": {
+      "protein": 0,
+      "calories": 0,
+      "carbs": 0,
+      "fat": 0
+     },
+     "isAvailable": true,
+     "isHidden": false,
+     "isHoverInfoEnabled": false,
+     "customizations": {
+      "sizeChoice": {
+       "choices": 1
+      },
+      "sweetChoice": {
+       "choices": 1
+      },
+      "iceChoice": {
+       "choices": 1
+      }
+     },
+     "customizationOrder": [
+      "sizeChoice",
+      "sweetChoice",
+      "iceChoice"
+     ]
+    },
+    {
+     "id": "m009",
+     "name": "卡拉雞腿堡",
+     "itemShortName": "卡拉雞腿堡",
+     "printShortName": "卡拉雞腿堡",
+     "price": 75,
+     "description": "卡拉雞腿堡，現做早餐（暫定範本價、含稅）；加蛋、口味、飲料甜度冰量自己選。",
+     "hoverDescription": "",
+     "image": "images/m009.jpg",
+     "gallery": [],
+     "ingredients": [],
+     "nutrition": {
+      "protein": 0,
+      "calories": 0,
+      "carbs": 0,
+      "fat": 0
+     },
+     "isAvailable": true,
+     "isHidden": false,
+     "isHoverInfoEnabled": false,
+     "customizations": {
+      "sizeChoice": {
+       "choices": 1
+      },
+      "sweetChoice": {
+       "choices": 1
+      },
+      "iceChoice": {
+       "choices": 1
+      }
+     },
+     "customizationOrder": [
+      "sizeChoice",
+      "sweetChoice",
+      "iceChoice"
+     ]
+    },
+    {
+     "id": "m010",
+     "name": "培根蛋漢堡",
+     "itemShortName": "培根蛋漢堡",
+     "printShortName": "培根蛋漢堡",
+     "price": 60,
+     "description": "培根蛋漢堡，現做早餐（暫定範本價、含稅）；加蛋、口味、飲料甜度冰量自己選。",
+     "hoverDescription": "",
+     "image": "images/m010.jpg",
+     "gallery": [],
+     "ingredients": [],
+     "nutrition": {
+      "protein": 0,
+      "calories": 0,
+      "carbs": 0,
+      "fat": 0
+     },
+     "isAvailable": true,
+     "isHidden": false,
+     "isHoverInfoEnabled": false,
+     "customizations": {
+      "sizeChoice": {
+       "choices": 1
+      },
+      "sweetChoice": {
+       "choices": 1
+      },
+      "iceChoice": {
+       "choices": 1
+      }
+     },
+     "customizationOrder": [
+      "sizeChoice",
+      "sweetChoice",
+      "iceChoice"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "飯糰與主食",
+   "description": "",
+   "items": [
+    {
+     "id": "m011",
+     "name": "招牌飯糰",
+     "itemShortName": "招牌飯糰",
+     "printShortName": "招牌飯糰",
+     "price": 50,
+     "description": "招牌飯糰，現做早餐（暫定範本價、含稅）；加蛋、口味、飲料甜度冰量自己選。",
+     "hoverDescription": "",
+     "image": "images/m011.jpg",
+     "gallery": [],
+     "ingredients": [],
+     "nutrition": {
+      "protein": 0,
+      "calories": 0,
+      "carbs": 0,
+      "fat": 0
+     },
+     "isAvailable": true,
+     "isHidden": false,
+     "isHoverInfoEnabled": false,
+     "customizations": {
+      "sizeChoice": {
+       "choices": 1
+      },
+      "sweetChoice": {
+       "choices": 1
+      },
+      "iceChoice": {
+       "choices": 1
+      }
+     },
+     "customizationOrder": [
+      "sizeChoice",
+      "sweetChoice",
+      "iceChoice"
+     ]
+    },
+    {
+     "id": "m012",
+     "name": "蘿蔔糕",
+     "itemShortName": "蘿蔔糕",
+     "printShortName": "蘿蔔糕",
+     "price": 40,
+     "description": "蘿蔔糕，現做早餐（暫定範本價、含稅）；加蛋、口味、飲料甜度冰量自己選。",
+     "hoverDescription": "",
+     "image": "images/m012.jpg",
+     "gallery": [],
+     "ingredients": [],
+     "nutrition": {
+      "protein": 0,
+      "calories": 0,
+      "carbs": 0,
+      "fat": 0
+     },
+     "isAvailable": true,
+     "isHidden": false,
+     "isHoverInfoEnabled": false,
+     "customizations": {
+      "sizeChoice": {
+       "choices": 1
+      },
+      "sweetChoice": {
+       "choices": 1
+      },
+      "iceChoice": {
+       "choices": 1
+      }
+     },
+     "customizationOrder": [
+      "sizeChoice",
+      "sweetChoice",
+      "iceChoice"
+     ]
+    },
+    {
+     "id": "m013",
+     "name": "鐵板麵",
+     "itemShortName": "鐵板麵",
+     "printShortName": "鐵板麵",
+     "price": 70,
+     "description": "鐵板麵，現做早餐（暫定範本價、含稅）；加蛋、口味、飲料甜度冰量自己選。",
+     "hoverDescription": "",
+     "image": "images/m013.jpg",
+     "gallery": [],
+     "ingredients": [],
+     "nutrition": {
+      "protein": 0,
+      "calories": 0,
+      "carbs": 0,
+      "fat": 0
+     },
+     "isAvailable": true,
+     "isHidden": false,
+     "isHoverInfoEnabled": false,
+     "customizations": {
+      "sizeChoice": {
+       "choices": 1
+      },
+      "sweetChoice": {
+       "choices": 1
+      },
+      "iceChoice": {
+       "choices": 1
+      }
+     },
+     "customizationOrder": [
+      "sizeChoice",
+      "sweetChoice",
+      "iceChoice"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "點心類",
+   "description": "",
+   "items": [
+    {
+     "id": "m014",
+     "name": "薯餅",
+     "itemShortName": "薯餅",
+     "printShortName": "薯餅",
+     "price": 30,
+     "description": "薯餅，現做早餐（暫定範本價、含稅）；加蛋、口味、飲料甜度冰量自己選。",
+     "hoverDescription": "",
+     "image": "images/m014.jpg",
+     "gallery": [],
+     "ingredients": [],
+     "nutrition": {
+      "protein": 0,
+      "calories": 0,
+      "carbs": 0,
+      "fat": 0
+     },
+     "isAvailable": true,
+     "isHidden": false,
+     "isHoverInfoEnabled": false,
+     "customizations": {
+      "sizeChoice": {
+       "choices": 1
+      },
+      "sweetChoice": {
+       "choices": 1
+      },
+      "iceChoice": {
+       "choices": 1
+      }
+     },
+     "customizationOrder": [
+      "sizeChoice",
+      "sweetChoice",
+      "iceChoice"
+     ]
+    },
+    {
+     "id": "m015",
+     "name": "雞塊（暫定份量）",
+     "itemShortName": "雞塊（暫定份量）",
+     "printShortName": "雞塊（暫定份量）",
+     "price": 45,
+     "description": "雞塊（暫定份量），現做早餐（暫定範本價、含稅）；加蛋、口味、飲料甜度冰量自己選。",
+     "hoverDescription": "",
+     "image": "images/m015.jpg",
+     "gallery": [],
+     "ingredients": [],
+     "nutrition": {
+      "protein": 0,
+      "calories": 0,
+      "carbs": 0,
+      "fat": 0
+     },
+     "isAvailable": true,
+     "isHidden": false,
+     "isHoverInfoEnabled": false,
+     "customizations": {
+      "sizeChoice": {
+       "choices": 1
+      },
+      "sweetChoice": {
+       "choices": 1
+      },
+      "iceChoice": {
+       "choices": 1
+      }
+     },
+     "customizationOrder": [
+      "sizeChoice",
+      "sweetChoice",
+      "iceChoice"
+     ]
+    },
+    {
+     "id": "m016",
+     "name": "小熱狗（暫定份量）",
+     "itemShortName": "小熱狗（暫定份量）",
+     "printShortName": "小熱狗（暫定份量）",
+     "price": 35,
+     "description": "小熱狗（暫定份量），現做早餐（暫定範本價、含稅）；加蛋、口味、飲料甜度冰量自己選。",
+     "hoverDescription": "",
+     "image": "images/m016.jpg",
+     "gallery": [],
+     "ingredients": [],
+     "nutrition": {
+      "protein": 0,
+      "calories": 0,
+      "carbs": 0,
+      "fat": 0
+     },
+     "isAvailable": true,
+     "isHidden": false,
+     "isHoverInfoEnabled": false,
+     "customizations": {
+      "sizeChoice": {
+       "choices": 1
+      },
+      "sweetChoice": {
+       "choices": 1
+      },
+      "iceChoice": {
+       "choices": 1
+      }
+     },
+     "customizationOrder": [
+      "sizeChoice",
+      "sweetChoice",
+      "iceChoice"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "飲料類",
+   "description": "",
+   "items": [
+    {
+     "id": "m017",
+     "name": "豆漿",
+     "itemShortName": "豆漿",
+     "printShortName": "豆漿",
+     "price": 25,
+     "description": "豆漿，現做早餐（暫定範本價、含稅）；加蛋、口味、飲料甜度冰量自己選。",
+     "hoverDescription": "",
+     "image": "images/m017.jpg",
+     "gallery": [],
+     "ingredients": [],
+     "nutrition": {
+      "protein": 0,
+      "calories": 0,
+      "carbs": 0,
+      "fat": 0
+     },
+     "isAvailable": true,
+     "isHidden": false,
+     "isHoverInfoEnabled": false,
+     "customizations": {
+      "sizeChoice": {
+       "choices": 1
+      },
+      "sweetChoice": {
+       "choices": 1
+      },
+      "iceChoice": {
+       "choices": 1
+      }
+     },
+     "customizationOrder": [
+      "sizeChoice",
+      "sweetChoice",
+      "iceChoice"
+     ]
+    },
+    {
+     "id": "m018",
+     "name": "奶茶",
+     "itemShortName": "奶茶",
+     "printShortName": "奶茶",
+     "price": 30,
+     "description": "奶茶，現做早餐（暫定範本價、含稅）；加蛋、口味、飲料甜度冰量自己選。",
+     "hoverDescription": "",
+     "image": "images/m018.jpg",
+     "gallery": [],
+     "ingredients": [],
+     "nutrition": {
+      "protein": 0,
+      "calories": 0,
+      "carbs": 0,
+      "fat": 0
+     },
+     "isAvailable": true,
+     "isHidden": false,
+     "isHoverInfoEnabled": false,
+     "customizations": {
+      "sizeChoice": {
+       "choices": 1
+      },
+      "sweetChoice": {
+       "choices": 1
+      },
+      "iceChoice": {
+       "choices": 1
+      }
+     },
+     "customizationOrder": [
+      "sizeChoice",
+      "sweetChoice",
+      "iceChoice"
+     ]
+    },
+    {
+     "id": "m019",
+     "name": "紅茶",
+     "itemShortName": "紅茶",
+     "printShortName": "紅茶",
+     "price": 20,
+     "description": "紅茶，現做早餐（暫定範本價、含稅）；加蛋、口味、飲料甜度冰量自己選。",
+     "hoverDescription": "",
+     "image": "images/m019.jpg",
+     "gallery": [],
+     "ingredients": [],
+     "nutrition": {
+      "protein": 0,
+      "calories": 0,
+      "carbs": 0,
+      "fat": 0
+     },
+     "isAvailable": true,
+     "isHidden": false,
+     "isHoverInfoEnabled": false,
+     "customizations": {
+      "sizeChoice": {
+       "choices": 1
+      },
+      "sweetChoice": {
+       "choices": 1
+      },
+      "iceChoice": {
+       "choices": 1
+      }
+     },
+     "customizationOrder": [
+      "sizeChoice",
+      "sweetChoice",
+      "iceChoice"
+     ]
+    },
+    {
+     "id": "m020",
+     "name": "咖啡",
+     "itemShortName": "咖啡",
+     "printShortName": "咖啡",
+     "price": 45,
+     "description": "咖啡，現做早餐（暫定範本價、含稅）；加蛋、口味、飲料甜度冰量自己選。",
+     "hoverDescription": "",
+     "image": "images/m020.jpg",
+     "gallery": [],
+     "ingredients": [],
+     "nutrition": {
+      "protein": 0,
+      "calories": 0,
+      "carbs": 0,
+      "fat": 0
+     },
+     "isAvailable": true,
+     "isHidden": false,
+     "isHoverInfoEnabled": false,
+     "customizations": {
+      "sizeChoice": {
+       "choices": 1
+      },
+      "sweetChoice": {
+       "choices": 1
+      },
+      "iceChoice": {
+       "choices": 1
+      }
+     },
+     "customizationOrder": [
+      "sizeChoice",
+      "sweetChoice",
+      "iceChoice"
+     ]
+    }
+   ]
+  }
+ ],
+ "addons": [
+  {
+   "id": "addon-1",
+   "name": "加蛋",
+   "price": 15,
+   "image": "./images/m001.jpg",
+   "isAvailable": true,
+   "img": "./images/m001.jpg"
+  },
+  {
+   "id": "addon-2",
+   "name": "加起司",
+   "price": 10,
+   "image": "./images/m002.jpg",
+   "isAvailable": true,
+   "img": "./images/m002.jpg"
+  },
+  {
+   "id": "addon-3",
+   "name": "加培根",
+   "price": 20,
+   "image": "./images/m003.jpg",
+   "isAvailable": true,
+   "img": "./images/m003.jpg"
+  },
+  {
+   "id": "addon-4",
+   "name": "加玉米",
+   "price": 10,
+   "image": "./images/m004.jpg",
+   "isAvailable": true,
+   "img": "./images/m004.jpg"
+  },
+  {
+   "id": "addon-5",
+   "name": "加火腿",
+   "price": 15,
+   "image": "./images/m005.jpg",
+   "isAvailable": true,
+   "img": "./images/m005.jpg"
+  },
+  {
+   "id": "addon-6",
+   "name": "加豬排",
+   "price": 30,
+   "image": "./images/m006.jpg",
+   "isAvailable": true,
+   "img": "./images/m006.jpg"
+  },
+  {
+   "id": "addon-7",
+   "name": "加薯餅",
+   "price": 30,
+   "image": "./images/m014.jpg",
+   "isAvailable": true,
+   "img": "./images/m014.jpg"
+  },
+  {
+   "id": "addon-8",
+   "name": "加雞塊",
+   "price": 45,
+   "image": "./images/m015.jpg",
+   "isAvailable": true,
+   "img": "./images/m015.jpg"
+  },
+  {
+   "id": "addon-9",
+   "name": "加小熱狗",
+   "price": 35,
+   "image": "./images/m016.jpg",
+   "isAvailable": true,
+   "img": "./images/m016.jpg"
+  },
+  {
+   "id": "addon-10",
+   "name": "外帶袋",
+   "price": 5,
+   "image": "./images/m011.jpg",
+   "isAvailable": true,
+   "img": "./images/m011.jpg"
+  }
+ ],
+ "meta": {
+  "sizeChoice": {
+   "title": "加蛋",
+   "limit": 1
+  },
+  "sweetChoice": {
+   "title": "口味",
+   "limit": 1
+  },
+  "iceChoice": {
+   "title": "飲料甜度冰量",
+   "limit": 1
+  }
+ },
+ "options": {
+  "sizeChoice": [
+   {
+    "name": "不加蛋",
+    "price": 0
+   },
+   {
+    "name": "加蛋",
+    "price": 15
+   }
+  ],
+  "sweetChoice": [
+   {
+    "name": "正常",
+    "price": 0
+   },
+   {
+    "name": "不加蔥",
+    "price": 0
+   },
+   {
+    "name": "小辣",
+    "price": 0
+   },
+   {
+    "name": "大辣",
+    "price": 0
+   }
+  ],
+  "iceChoice": [
+   {
+    "name": "正常甜正常冰",
+    "price": 0
+   },
+   {
+    "name": "半糖",
+    "price": 0
+   },
+   {
+    "name": "無糖",
+    "price": 0
+   },
+   {
+    "name": "去冰",
+    "price": 0
+   },
+   {
+    "name": "熱",
+    "price": 0
+   }
   ]
+ },
+ "updatedAt": "2026-12-31"
 }

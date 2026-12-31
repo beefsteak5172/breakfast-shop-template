@@ -1,0 +1,2269 @@
+{
+ "menuVersion": "breakfast-20261231-20",
+ "sourceUpdatedAt": "2026-12-31",
+ "generatedAt": "2026-12-31",
+ "note": "早餐店（暫定範本）菜單 20 項，暫定範本價、含稅",
+ "shopName": "早餐店（暫定範本）",
+ "items": [
+  {
+   "id": "M001",
+   "storeItemId": "m001",
+   "category": "蛋餅類",
+   "name": "原味蛋餅",
+   "rawName": "原味蛋餅",
+   "basePrice": 35,
+   "image": "m001.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "加蛋",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "不加蛋",
+       "rawName": "不加蛋",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "加蛋",
+       "rawName": "加蛋",
+       "price": 15,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "口味",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "正常",
+       "rawName": "正常",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "不加蔥",
+       "rawName": "不加蔥",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S3",
+       "name": "小辣",
+       "rawName": "小辣",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S4",
+       "name": "大辣",
+       "rawName": "大辣",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "飲料甜度冰量",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "I1",
+       "name": "正常甜正常冰",
+       "rawName": "正常甜正常冰",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I2",
+       "name": "半糖",
+       "rawName": "半糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I3",
+       "name": "無糖",
+       "rawName": "無糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I4",
+       "name": "去冰",
+       "rawName": "去冰",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I5",
+       "name": "熱",
+       "rawName": "熱",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M002",
+   "storeItemId": "m002",
+   "category": "蛋餅類",
+   "name": "起司蛋餅",
+   "rawName": "起司蛋餅",
+   "basePrice": 45,
+   "image": "m002.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "加蛋",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "不加蛋",
+       "rawName": "不加蛋",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "加蛋",
+       "rawName": "加蛋",
+       "price": 15,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "口味",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "正常",
+       "rawName": "正常",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "不加蔥",
+       "rawName": "不加蔥",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S3",
+       "name": "小辣",
+       "rawName": "小辣",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S4",
+       "name": "大辣",
+       "rawName": "大辣",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "飲料甜度冰量",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "I1",
+       "name": "正常甜正常冰",
+       "rawName": "正常甜正常冰",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I2",
+       "name": "半糖",
+       "rawName": "半糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I3",
+       "name": "無糖",
+       "rawName": "無糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I4",
+       "name": "去冰",
+       "rawName": "去冰",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I5",
+       "name": "熱",
+       "rawName": "熱",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M003",
+   "storeItemId": "m003",
+   "category": "蛋餅類",
+   "name": "培根蛋餅",
+   "rawName": "培根蛋餅",
+   "basePrice": 50,
+   "image": "m003.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "加蛋",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "不加蛋",
+       "rawName": "不加蛋",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "加蛋",
+       "rawName": "加蛋",
+       "price": 15,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "口味",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "正常",
+       "rawName": "正常",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "不加蔥",
+       "rawName": "不加蔥",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S3",
+       "name": "小辣",
+       "rawName": "小辣",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S4",
+       "name": "大辣",
+       "rawName": "大辣",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "飲料甜度冰量",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "I1",
+       "name": "正常甜正常冰",
+       "rawName": "正常甜正常冰",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I2",
+       "name": "半糖",
+       "rawName": "半糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I3",
+       "name": "無糖",
+       "rawName": "無糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I4",
+       "name": "去冰",
+       "rawName": "去冰",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I5",
+       "name": "熱",
+       "rawName": "熱",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M004",
+   "storeItemId": "m004",
+   "category": "蛋餅類",
+   "name": "玉米蛋餅",
+   "rawName": "玉米蛋餅",
+   "basePrice": 45,
+   "image": "m004.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "加蛋",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "不加蛋",
+       "rawName": "不加蛋",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "加蛋",
+       "rawName": "加蛋",
+       "price": 15,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "口味",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "正常",
+       "rawName": "正常",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "不加蔥",
+       "rawName": "不加蔥",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S3",
+       "name": "小辣",
+       "rawName": "小辣",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S4",
+       "name": "大辣",
+       "rawName": "大辣",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "飲料甜度冰量",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "I1",
+       "name": "正常甜正常冰",
+       "rawName": "正常甜正常冰",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I2",
+       "name": "半糖",
+       "rawName": "半糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I3",
+       "name": "無糖",
+       "rawName": "無糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I4",
+       "name": "去冰",
+       "rawName": "去冰",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I5",
+       "name": "熱",
+       "rawName": "熱",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M005",
+   "storeItemId": "m005",
+   "category": "吐司類",
+   "name": "火腿蛋吐司",
+   "rawName": "火腿蛋吐司",
+   "basePrice": 45,
+   "image": "m005.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "加蛋",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "不加蛋",
+       "rawName": "不加蛋",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "加蛋",
+       "rawName": "加蛋",
+       "price": 15,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "口味",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "正常",
+       "rawName": "正常",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "不加蔥",
+       "rawName": "不加蔥",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S3",
+       "name": "小辣",
+       "rawName": "小辣",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S4",
+       "name": "大辣",
+       "rawName": "大辣",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "飲料甜度冰量",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "I1",
+       "name": "正常甜正常冰",
+       "rawName": "正常甜正常冰",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I2",
+       "name": "半糖",
+       "rawName": "半糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I3",
+       "name": "無糖",
+       "rawName": "無糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I4",
+       "name": "去冰",
+       "rawName": "去冰",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I5",
+       "name": "熱",
+       "rawName": "熱",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M006",
+   "storeItemId": "m006",
+   "category": "吐司類",
+   "name": "豬排蛋吐司",
+   "rawName": "豬排蛋吐司",
+   "basePrice": 60,
+   "image": "m006.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "加蛋",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "不加蛋",
+       "rawName": "不加蛋",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "加蛋",
+       "rawName": "加蛋",
+       "price": 15,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "口味",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "正常",
+       "rawName": "正常",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "不加蔥",
+       "rawName": "不加蔥",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S3",
+       "name": "小辣",
+       "rawName": "小辣",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S4",
+       "name": "大辣",
+       "rawName": "大辣",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "飲料甜度冰量",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "I1",
+       "name": "正常甜正常冰",
+       "rawName": "正常甜正常冰",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I2",
+       "name": "半糖",
+       "rawName": "半糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I3",
+       "name": "無糖",
+       "rawName": "無糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I4",
+       "name": "去冰",
+       "rawName": "去冰",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I5",
+       "name": "熱",
+       "rawName": "熱",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M007",
+   "storeItemId": "m007",
+   "category": "吐司類",
+   "name": "鮪魚蛋吐司",
+   "rawName": "鮪魚蛋吐司",
+   "basePrice": 55,
+   "image": "m007.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "加蛋",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "不加蛋",
+       "rawName": "不加蛋",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "加蛋",
+       "rawName": "加蛋",
+       "price": 15,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "口味",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "正常",
+       "rawName": "正常",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "不加蔥",
+       "rawName": "不加蔥",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S3",
+       "name": "小辣",
+       "rawName": "小辣",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S4",
+       "name": "大辣",
+       "rawName": "大辣",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "飲料甜度冰量",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "I1",
+       "name": "正常甜正常冰",
+       "rawName": "正常甜正常冰",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I2",
+       "name": "半糖",
+       "rawName": "半糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I3",
+       "name": "無糖",
+       "rawName": "無糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I4",
+       "name": "去冰",
+       "rawName": "去冰",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I5",
+       "name": "熱",
+       "rawName": "熱",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M008",
+   "storeItemId": "m008",
+   "category": "漢堡類",
+   "name": "豬排漢堡",
+   "rawName": "豬排漢堡",
+   "basePrice": 65,
+   "image": "m008.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "加蛋",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "不加蛋",
+       "rawName": "不加蛋",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "加蛋",
+       "rawName": "加蛋",
+       "price": 15,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "口味",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "正常",
+       "rawName": "正常",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "不加蔥",
+       "rawName": "不加蔥",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S3",
+       "name": "小辣",
+       "rawName": "小辣",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S4",
+       "name": "大辣",
+       "rawName": "大辣",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "飲料甜度冰量",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "I1",
+       "name": "正常甜正常冰",
+       "rawName": "正常甜正常冰",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I2",
+       "name": "半糖",
+       "rawName": "半糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I3",
+       "name": "無糖",
+       "rawName": "無糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I4",
+       "name": "去冰",
+       "rawName": "去冰",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I5",
+       "name": "熱",
+       "rawName": "熱",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M009",
+   "storeItemId": "m009",
+   "category": "漢堡類",
+   "name": "卡拉雞腿堡",
+   "rawName": "卡拉雞腿堡",
+   "basePrice": 75,
+   "image": "m009.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "加蛋",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "不加蛋",
+       "rawName": "不加蛋",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "加蛋",
+       "rawName": "加蛋",
+       "price": 15,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "口味",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "正常",
+       "rawName": "正常",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "不加蔥",
+       "rawName": "不加蔥",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S3",
+       "name": "小辣",
+       "rawName": "小辣",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S4",
+       "name": "大辣",
+       "rawName": "大辣",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "飲料甜度冰量",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "I1",
+       "name": "正常甜正常冰",
+       "rawName": "正常甜正常冰",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I2",
+       "name": "半糖",
+       "rawName": "半糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I3",
+       "name": "無糖",
+       "rawName": "無糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I4",
+       "name": "去冰",
+       "rawName": "去冰",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I5",
+       "name": "熱",
+       "rawName": "熱",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M010",
+   "storeItemId": "m010",
+   "category": "漢堡類",
+   "name": "培根蛋漢堡",
+   "rawName": "培根蛋漢堡",
+   "basePrice": 60,
+   "image": "m010.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "加蛋",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "不加蛋",
+       "rawName": "不加蛋",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "加蛋",
+       "rawName": "加蛋",
+       "price": 15,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "口味",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "正常",
+       "rawName": "正常",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "不加蔥",
+       "rawName": "不加蔥",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S3",
+       "name": "小辣",
+       "rawName": "小辣",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S4",
+       "name": "大辣",
+       "rawName": "大辣",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "飲料甜度冰量",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "I1",
+       "name": "正常甜正常冰",
+       "rawName": "正常甜正常冰",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I2",
+       "name": "半糖",
+       "rawName": "半糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I3",
+       "name": "無糖",
+       "rawName": "無糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I4",
+       "name": "去冰",
+       "rawName": "去冰",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I5",
+       "name": "熱",
+       "rawName": "熱",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M011",
+   "storeItemId": "m011",
+   "category": "飯糰與主食",
+   "name": "招牌飯糰",
+   "rawName": "招牌飯糰",
+   "basePrice": 50,
+   "image": "m011.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "加蛋",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "不加蛋",
+       "rawName": "不加蛋",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "加蛋",
+       "rawName": "加蛋",
+       "price": 15,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "口味",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "正常",
+       "rawName": "正常",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "不加蔥",
+       "rawName": "不加蔥",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S3",
+       "name": "小辣",
+       "rawName": "小辣",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S4",
+       "name": "大辣",
+       "rawName": "大辣",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "飲料甜度冰量",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "I1",
+       "name": "正常甜正常冰",
+       "rawName": "正常甜正常冰",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I2",
+       "name": "半糖",
+       "rawName": "半糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I3",
+       "name": "無糖",
+       "rawName": "無糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I4",
+       "name": "去冰",
+       "rawName": "去冰",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I5",
+       "name": "熱",
+       "rawName": "熱",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M012",
+   "storeItemId": "m012",
+   "category": "飯糰與主食",
+   "name": "蘿蔔糕",
+   "rawName": "蘿蔔糕",
+   "basePrice": 40,
+   "image": "m012.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "加蛋",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "不加蛋",
+       "rawName": "不加蛋",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "加蛋",
+       "rawName": "加蛋",
+       "price": 15,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "口味",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "正常",
+       "rawName": "正常",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "不加蔥",
+       "rawName": "不加蔥",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S3",
+       "name": "小辣",
+       "rawName": "小辣",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S4",
+       "name": "大辣",
+       "rawName": "大辣",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "飲料甜度冰量",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "I1",
+       "name": "正常甜正常冰",
+       "rawName": "正常甜正常冰",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I2",
+       "name": "半糖",
+       "rawName": "半糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I3",
+       "name": "無糖",
+       "rawName": "無糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I4",
+       "name": "去冰",
+       "rawName": "去冰",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I5",
+       "name": "熱",
+       "rawName": "熱",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M013",
+   "storeItemId": "m013",
+   "category": "飯糰與主食",
+   "name": "鐵板麵",
+   "rawName": "鐵板麵",
+   "basePrice": 70,
+   "image": "m013.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "加蛋",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "不加蛋",
+       "rawName": "不加蛋",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "加蛋",
+       "rawName": "加蛋",
+       "price": 15,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "口味",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "正常",
+       "rawName": "正常",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "不加蔥",
+       "rawName": "不加蔥",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S3",
+       "name": "小辣",
+       "rawName": "小辣",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S4",
+       "name": "大辣",
+       "rawName": "大辣",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "飲料甜度冰量",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "I1",
+       "name": "正常甜正常冰",
+       "rawName": "正常甜正常冰",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I2",
+       "name": "半糖",
+       "rawName": "半糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I3",
+       "name": "無糖",
+       "rawName": "無糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I4",
+       "name": "去冰",
+       "rawName": "去冰",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I5",
+       "name": "熱",
+       "rawName": "熱",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M014",
+   "storeItemId": "m014",
+   "category": "點心類",
+   "name": "薯餅",
+   "rawName": "薯餅",
+   "basePrice": 30,
+   "image": "m014.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "加蛋",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "不加蛋",
+       "rawName": "不加蛋",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "加蛋",
+       "rawName": "加蛋",
+       "price": 15,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "口味",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "正常",
+       "rawName": "正常",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "不加蔥",
+       "rawName": "不加蔥",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S3",
+       "name": "小辣",
+       "rawName": "小辣",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S4",
+       "name": "大辣",
+       "rawName": "大辣",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "飲料甜度冰量",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "I1",
+       "name": "正常甜正常冰",
+       "rawName": "正常甜正常冰",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I2",
+       "name": "半糖",
+       "rawName": "半糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I3",
+       "name": "無糖",
+       "rawName": "無糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I4",
+       "name": "去冰",
+       "rawName": "去冰",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I5",
+       "name": "熱",
+       "rawName": "熱",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M015",
+   "storeItemId": "m015",
+   "category": "點心類",
+   "name": "雞塊（暫定份量）",
+   "rawName": "雞塊（暫定份量）",
+   "basePrice": 45,
+   "image": "m015.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "加蛋",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "不加蛋",
+       "rawName": "不加蛋",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "加蛋",
+       "rawName": "加蛋",
+       "price": 15,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "口味",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "正常",
+       "rawName": "正常",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "不加蔥",
+       "rawName": "不加蔥",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S3",
+       "name": "小辣",
+       "rawName": "小辣",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S4",
+       "name": "大辣",
+       "rawName": "大辣",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "飲料甜度冰量",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "I1",
+       "name": "正常甜正常冰",
+       "rawName": "正常甜正常冰",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I2",
+       "name": "半糖",
+       "rawName": "半糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I3",
+       "name": "無糖",
+       "rawName": "無糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I4",
+       "name": "去冰",
+       "rawName": "去冰",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I5",
+       "name": "熱",
+       "rawName": "熱",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M016",
+   "storeItemId": "m016",
+   "category": "點心類",
+   "name": "小熱狗（暫定份量）",
+   "rawName": "小熱狗（暫定份量）",
+   "basePrice": 35,
+   "image": "m016.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "加蛋",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "不加蛋",
+       "rawName": "不加蛋",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "加蛋",
+       "rawName": "加蛋",
+       "price": 15,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "口味",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "正常",
+       "rawName": "正常",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "不加蔥",
+       "rawName": "不加蔥",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S3",
+       "name": "小辣",
+       "rawName": "小辣",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S4",
+       "name": "大辣",
+       "rawName": "大辣",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "飲料甜度冰量",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "I1",
+       "name": "正常甜正常冰",
+       "rawName": "正常甜正常冰",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I2",
+       "name": "半糖",
+       "rawName": "半糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I3",
+       "name": "無糖",
+       "rawName": "無糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I4",
+       "name": "去冰",
+       "rawName": "去冰",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I5",
+       "name": "熱",
+       "rawName": "熱",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M017",
+   "storeItemId": "m017",
+   "category": "飲料類",
+   "name": "豆漿",
+   "rawName": "豆漿",
+   "basePrice": 25,
+   "image": "m017.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "加蛋",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "不加蛋",
+       "rawName": "不加蛋",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "加蛋",
+       "rawName": "加蛋",
+       "price": 15,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "口味",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "正常",
+       "rawName": "正常",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "不加蔥",
+       "rawName": "不加蔥",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S3",
+       "name": "小辣",
+       "rawName": "小辣",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S4",
+       "name": "大辣",
+       "rawName": "大辣",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "飲料甜度冰量",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "I1",
+       "name": "正常甜正常冰",
+       "rawName": "正常甜正常冰",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I2",
+       "name": "半糖",
+       "rawName": "半糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I3",
+       "name": "無糖",
+       "rawName": "無糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I4",
+       "name": "去冰",
+       "rawName": "去冰",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I5",
+       "name": "熱",
+       "rawName": "熱",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M018",
+   "storeItemId": "m018",
+   "category": "飲料類",
+   "name": "奶茶",
+   "rawName": "奶茶",
+   "basePrice": 30,
+   "image": "m018.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "加蛋",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "不加蛋",
+       "rawName": "不加蛋",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "加蛋",
+       "rawName": "加蛋",
+       "price": 15,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "口味",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "正常",
+       "rawName": "正常",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "不加蔥",
+       "rawName": "不加蔥",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S3",
+       "name": "小辣",
+       "rawName": "小辣",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S4",
+       "name": "大辣",
+       "rawName": "大辣",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "飲料甜度冰量",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "I1",
+       "name": "正常甜正常冰",
+       "rawName": "正常甜正常冰",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I2",
+       "name": "半糖",
+       "rawName": "半糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I3",
+       "name": "無糖",
+       "rawName": "無糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I4",
+       "name": "去冰",
+       "rawName": "去冰",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I5",
+       "name": "熱",
+       "rawName": "熱",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M019",
+   "storeItemId": "m019",
+   "category": "飲料類",
+   "name": "紅茶",
+   "rawName": "紅茶",
+   "basePrice": 20,
+   "image": "m019.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "加蛋",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "不加蛋",
+       "rawName": "不加蛋",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "加蛋",
+       "rawName": "加蛋",
+       "price": 15,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "口味",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "正常",
+       "rawName": "正常",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "不加蔥",
+       "rawName": "不加蔥",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S3",
+       "name": "小辣",
+       "rawName": "小辣",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S4",
+       "name": "大辣",
+       "rawName": "大辣",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "飲料甜度冰量",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "I1",
+       "name": "正常甜正常冰",
+       "rawName": "正常甜正常冰",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I2",
+       "name": "半糖",
+       "rawName": "半糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I3",
+       "name": "無糖",
+       "rawName": "無糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I4",
+       "name": "去冰",
+       "rawName": "去冰",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I5",
+       "name": "熱",
+       "rawName": "熱",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M020",
+   "storeItemId": "m020",
+   "category": "飲料類",
+   "name": "咖啡",
+   "rawName": "咖啡",
+   "basePrice": 45,
+   "image": "m020.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "加蛋",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "不加蛋",
+       "rawName": "不加蛋",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "加蛋",
+       "rawName": "加蛋",
+       "price": 15,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "口味",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "正常",
+       "rawName": "正常",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "不加蔥",
+       "rawName": "不加蔥",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S3",
+       "name": "小辣",
+       "rawName": "小辣",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S4",
+       "name": "大辣",
+       "rawName": "大辣",
+       "price": 0,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "飲料甜度冰量",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "I1",
+       "name": "正常甜正常冰",
+       "rawName": "正常甜正常冰",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I2",
+       "name": "半糖",
+       "rawName": "半糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I3",
+       "name": "無糖",
+       "rawName": "無糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I4",
+       "name": "去冰",
+       "rawName": "去冰",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I5",
+       "name": "熱",
+       "rawName": "熱",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

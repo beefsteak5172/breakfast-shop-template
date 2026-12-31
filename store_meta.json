@@ -1,0 +1,46 @@
+{
+ "shopName": "早餐店（暫定範本）",
+ "englishName": "BREAKFAST TEMPLATE",
+ "slogan": "現做早餐，加蛋口味自己選。",
+ "intro": "現做早餐（暫定範本），價格含稅。",
+ "hours": "待提供",
+ "closedDays": "待提供",
+ "address": "待提供",
+ "phone": "待提供",
+ "mapUrl": "待提供",
+ "area": "待提供",
+ "city": "待提供",
+ "orderTypes": [
+  "外帶",
+  "內用",
+  "自取"
+ ],
+ "delivery": false,
+ "payment": [
+  "現金",
+  "轉帳"
+ ],
+ "transferAccount": "待提供",
+ "paperWidth": "80mm",
+ "colors": {
+  "bg": "#FFF7ED",
+  "primary": "#EA580C",
+  "accent": "#F59E0B"
+ },
+ "tables": [
+  "A1",
+  "A2",
+  "A3",
+  "A4",
+  "A5",
+  "A6"
+ ],
+ "lastOrderTime": "待提供",
+ "invoice": "關閉（統編待提供，不開發票）",
+ "tax": "含稅定價",
+ "taxId": "待提供",
+ "ports": {
+  "print": 8875,
+  "boards": 9009
+ }
+}
