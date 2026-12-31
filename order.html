@@ -1,6 +1,6 @@
 <!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>早餐店點餐（暫定範本）</title><style>body{font-family:system-ui,'Microsoft JhengHei',sans-serif;margin:0;background:#fff7ed;color:#431407}header{background:#ea580c;color:#fff;padding:20px}main{max-width:1000px;margin:auto;padding:16px}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px}.card{background:#fff;border-radius:14px;padding:12px;box-shadow:0 2px 8px #0002}.card img{width:100%;border-radius:10px}button{background:#ea580c;color:#fff;border:0;border-radius:10px;padding:10px 16px;cursor:pointer}input,select,textarea{padding:9px;border:1px solid #ccc;border-radius:8px}.note{background:#ffedd5;padding:10px;border-radius:10px}</style></head><body>
 <header><h1>線上點餐</h1><p>內用選桌號／外帶自取・價格含稅</p></header><main>
-<p class="note">暫定範本價、含稅。雲端未部署時送單只存本機示範，不會真的進店。</p>
+<p class="note">暫定範本價、含稅。送單進雲端後台。</p>
 <label>方式 <select id="mode"><option value="dinein">內用</option><option value="takeout">外帶</option></select></label>
 <label>桌號 <select id="table"></select></label>
 <label>姓名 <input id="cust" placeholder="選填"></label>
@@ -9,7 +9,7 @@
 <button id="submit">送出訂單</button><p id="result"></p></main>
 <script>
 const DB='breakfast_shop_db_v1';let MENU=null;const cart=[];
-const WORKER_URL=''; // 部署後填 Worker 網址（佔位符，勿放密鑰）
+const WORKER_URL='https://script.google.com/macros/s/AKfycby4zeKYyqLrFMFDsvlkVP_XzbAyiZztqfUpQw7oSLQYcqwxarytnq4BK9SXpkdnxehl/exec'; // GAS 直連（Worker 未建前）
 function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
 fetch('menu_config.json').then(r=>r.json()).then(m=>{MENU=m;
  table.innerHTML=m.tables.map(t=>'<option>'+t+'</option>').join('');
@@ -22,7 +22,7 @@ function render(){cartEl=document.getElementById('cart');cartEl.innerHTML=cart.l
 document.getElementById('submit').onclick=async()=>{
  if(!cart.length){result.textContent='請先選品項';return;}
  const payload={action:'order',clientRequestId:(crypto.randomUUID?crypto.randomUUID():'req-'+Date.now()),mode:mode.value,table:mode.value==='dinein'?table.value:'',customer:cust.value,note:note.value,items:cart};
- if(WORKER_URL){const r=await fetch(WORKER_URL,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});const j=await r.json();result.textContent=JSON.stringify(j);return;}
+ if(WORKER_URL){const r=await fetch(WORKER_URL,{method:'POST',headers:{'Content-Type':'text/plain'},body:JSON.stringify(payload)});const j=await r.json();result.textContent=JSON.stringify(j);return;}
  const orders=JSON.parse(localStorage.getItem(DB)||'[]');const no='BF-LOCAL-'+String(orders.length+1).padStart(4,'0');
  orders.push({...payload,orderNo:no,status:'new',total:cart.reduce((s,l)=>s+priceOf(l),0),createdAt:new Date().toISOString(),localDemo:true});
  localStorage.setItem(DB,JSON.stringify(orders));result.textContent='本機示範訂單 '+no+'（未串雲端）總計含稅 $'+orders[orders.length-1].total;
