@@ -9,7 +9,7 @@
 <button id="submit">送出訂單</button><p id="result"></p></main>
 <script>
 const DB='breakfast_shop_db_v1';let MENU=null;const cart=[];
-const WORKER_URL='https://script.google.com/macros/s/AKfycby4zeKYyqLrFMFDsvlkVP_XzbAyiZztqfUpQw7oSLQYcqwxarytnq4BK9SXpkdnxehl/exec'; // GAS 直連（Worker 未建前）
+const WORKER_URL='https://breakfast-shop-proxy.tobehonesttw.workers.dev/'; // 經 Worker 代理送單，公開頁不含後端網址
 function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
 fetch('menu_config.json').then(r=>r.json()).then(m=>{MENU=m;
  table.innerHTML=m.tables.map(t=>'<option>'+t+'</option>').join('');
